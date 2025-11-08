@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intotouch - Arquitectura Empresarial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Intotouch</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#caso-estudio" class="nav-link">Caso de estudio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#arquitectura" class="nav-link">Arquitectura EA</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#analisis-porter" class="nav-link">Analisis Porter</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#oceano-azul" class="nav-link">Oceano Azul</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero con Carrusel -->
+    <section id="inicio" class="hero">
+        <div class="carousel">
+            <div class="carousel-slides">
+                <div class="carousel-slide active">
+                    <div class="slide-content">
+                        <h1>Transformación Digital Empresarial</h1>
+                        <p>Soluciones integrales de arquitectura empresarial para impulsar tu negocio</p>
+                        <a href="#arquitectura" class="cta-button">Descubrir Más</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <h1>Innovación Tecnológica</h1>
+                        <p>Implementamos las mejores prácticas TOGAF para tu organización</p>
+                        <a href="#servicios" class="cta-button">Nuestros Servicios</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <h1>Expertos en EA</h1>
+                        <p>Más de 10 años de experiencia en arquitectura empresarial</p>
+                        <a href="#contacto" class="cta-button">Contáctanos</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-prev">‹</button>
+                <button class="carousel-next">›</button>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Caso de estudio -->
+     <section id="caso-estudio" class="case-study">
+    <div class="container">
+        <h2 class="section-title">Caso de Estudio</h2>
+        <p class="section-subtitle">Plataforma ERP Modular en la Nube para PYMES Colombianas</p>
+        
+        <div class="case-study-content">
+            <div class="case-study-text">
+                <div class="case-study-header">
+                    <h3>Plataforma de Gestión Integrada</h3>
+                    <span class="case-tag">ERP Modular</span>
+                </div>
+                
+                <div class="case-study-section">
+                    <h4><i class="fas fa-bullseye"></i> Objetivo del Proyecto</h4>
+                    <p>Desarrollar una plataforma ERP en la nube específicamente diseñada para las necesidades de las pequeñas y medianas empresas colombianas, simplificando su gestión administrativa y contable.</p>
+                </div>
+
+                <div class="case-study-section">
+                    <h4><i class="fas fa-rocket"></i> Misión</h4>
+                    <p>Simplificar la gestión administrativa y contable de las PYMES colombianas a través de una plataforma en la nube, cumpliendo siempre con la normativa local y adaptándose a las particularidades del mercado colombiano.</p>
+                </div>
+
+                <div class="case-study-section">
+                    <h4><i class="fas fa-cube"></i> Características Principales</h4>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Arquitectura en la Nube</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span>Diseño Modular</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Normativa Colombiana</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Acceso Multiplataforma</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-section">
+                    <h4><i class="fas fa-chart-line"></i> Beneficios Esperados</h4>
+                    <ul class="benefits-list">
+                        <li>Reducción de costos operativos en un 30%</li>
+                        <li>Automatización de procesos contables y fiscales</li>
+                        <li>Cumplimiento normativo DIAN automatizado</li>
+                        <li>Escalabilidad según crecimiento del negocio</li>
+                        <li>Acceso en tiempo real desde cualquier dispositivo</li>
+                    </ul>
+                </div>
+
+                <div class="case-study-section">
+                    <h4><i class="fas fa-users"></i> Público Objetivo</h4>
+                    <p>Pequeñas y medianas empresas colombianas de diversos sectores, con especial enfoque en:</p>
+                    <ul class="target-list">
+                        <li>Comercio minorista y mayorista</li>
+                        <li>Servicios profesionales</li>
+                        <li>Manufactura local</li>
+                        <li>Startups en crecimiento</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study-image">
+                <div class="image-container">
+                    <!-- ESPACIO PARA TU IMAGEN -->
+                    <div class="image-placeholder">
+<img src="https://progenius.au/wp-content/uploads/2025/04/the-importance-of-using-or-developing-an_8DpvyDi4Tb-JwMFOtNpkOQ_vn1e_otaTaSSkNBxyl3wIQ-thegem-post-thumb-large.jpeg" alt="Plataforma ERP para PYMES Colombianas" class="case-study-img">
+                    </div>
+                    <!-- FIN DEL ESPACIO PARA IMAGEN -->
+                    
+                    <div class="image-caption">
+                        <h5>Arquitectura Propuesta</h5>
+                        <p>Plataforma ERP modular escalable en la nube</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="case-study-cta">
+            <h4>¿Interesado en implementar esta solución?</h4>
+            <p>Contáctanos para una consultoría personalizada</p>
+            <a href="#contacto" class="cta-button">Solicitar Asesoría</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Sección Arquitectura Empresarial (la que ya teníamos) -->
+    <section id="arquitectura" class="architecture">
+        <div class="container">
+            <h2 class="section-title">Framework de Arquitectura Empresarial</h2>
+            <p class="section-subtitle">Basado en las mejores prácticas TOGAF</p>
+            
+            <div class="cards-grid">
+                <div class="card" id="card-preliminary">
+                    <div class="card-header">
+                        <div class="card-icon phase-preliminary">P</div>
+                        <h3 class="card-title">Preliminary</h3>
+                    </div>
+                    <div class="card-content">
+                        Fase inicial donde se establecen los fundamentos y se prepara el terreno para el desarrollo de la arquitectura.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-a">
+                    <div class="card-header">
+                        <div class="card-icon phase-a">A</div>
+                        <h3 class="card-title">Vision de Arquitectura</h3>
+                    </div>
+                    <div class="card-content">
+                        Define la visión de la arquitectura empresarial, estableciendo objetivos y alcance del trabajo.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-b">
+                    <div class="card-header">
+                        <div class="card-icon phase-b">B</div>
+                        <h3 class="card-title">Business Architecture</h3>
+                    </div>
+                    <div class="card-content">
+                        Desarrolla la arquitectura del negocio, procesos, gobernanza y estrategia empresarial.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-c">
+                    <div class="card-header">
+                        <div class="card-icon phase-c">C</div>
+                        <h3 class="card-title">Information Systems Architectures</h3>
+                    </div>
+                    <div class="card-content">
+                        Define las arquitecturas de datos y aplicaciones necesarias para soportar el negocio.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-d">
+                    <div class="card-header">
+                        <div class="card-icon phase-d">D</div>
+                        <h3 class="card-title">Technology Architecture</h3>
+                    </div>
+                    <div class="card-content">
+                        Describe la infraestructura tecnológica necesaria para soportar las arquitecturas.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-e">
+                    <div class="card-header">
+                        <div class="card-icon phase-e">E</div>
+                        <h3 class="card-title">Opportunities and Solutions</h3>
+                    </div>
+                    <div class="card-content">
+                        Identifica y evalúa oportunidades de implementación y define soluciones.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-f">
+                    <div class="card-header">
+                        <div class="card-icon phase-f">F</div>
+                        <h3 class="card-title">Migration Planning</h3>
+                    </div>
+                    <div class="card-content">
+                        Desarrolla un plan detallado para la migración al estado objetivo.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-g">
+                    <div class="card-header">
+                        <div class="card-icon phase-g">G</div>
+                        <h3 class="card-title">Implementation Governance</h3>
+                    </div>
+                    <div class="card-content">
+                        Establece mecanismos de gobierno para supervisar la implementación.
+                    </div>
+                </div>
+                
+                <div class="card" id="card-h">
+                    <div class="card-header">
+                        <div class="card-icon phase-h">H</div>
+                        <h3 class="card-title">Architecture Change Management</h3>
+                    </div>
+                    <div class="card-content">
+                        Gestiona los cambios en la arquitectura a lo largo del tiempo.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-panel" id="info-panel">
+                <div class="info-header">
+                    <div class="info-icon phase-preliminary" id="info-icon">P</div>
+                    <h2 class="info-title" id="info-title">Selecciona una fase</h2>
+                </div>
+                <div class="info-content" id="info-content">
+                    Haz clic en cualquiera de las fases para ver información detallada sobre ella.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Análisis Porter -->
+    <section id="analisis-porter" class="porter-analysis">
+        <div class="container">
+            <h2 class="section-title">Análisis Competitivo</h2>
+            <p class="section-subtitle">Modelo de las 5 Fuerzas de Porter - Plataforma ERP para PYMES Colombianas</p>
+            
+            <div class="porter-intro">
+                <div class="intro-card">
+                    <i class="fas fa-chess-board"></i>
+                    <h3>Análisis Estratégico</h3>
+                    <p>Evaluación del entorno competitivo mediante el modelo clásico de Michael Porter para determinar la viabilidad y estrategias de posicionamiento de Intotouch en el mercado colombiano de ERPs.</p>
+                </div>
+            </div>
+
+            <div class="porter-forces">
+                <!-- Fuerza 1 -->
+                <div class="force-card" data-force="1">
+                    <div class="force-header">
+                        <div class="force-icon">
+                            <i class="fas fa-door-open"></i>
+                        </div>
+                        <div class="force-title">
+                            <h3>Amenaza de Nuevos Entrantes</h3>
+                            <div class="force-level moderate">
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-label">Moderada</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="force-content">
+                        <p>Aunque existen bajos costos iniciales para ingresar al mercado de software en la nube, la confianza del cliente y el cumplimiento normativo representan barreras significativas.</p>
+                        <div class="force-strategy">
+                            <h4>Estrategia Intotouch:</h4>
+                            <ul>
+                                <li>Enfoque local especializado en normativa colombiana</li>
+                                <li>Arquitectura modular que permite personalización</li>
+                                <li>Construcción de confianza mediante casos de éxito locales</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fuerza 2 -->
+                <div class="force-card" data-force="2">
+                    <div class="force-header">
+                        <div class="force-icon">
+                            <i class="fas fa-truck-loading"></i>
+                        </div>
+                        <div class="force-title">
+                            <h3>Poder de Negociación de los Proveedores</h3>
+                            <div class="force-level low">
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-label">Bajo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="force-content">
+                        <p>El uso de servicios de nube pública (AWS, Azure o GCP) permite flexibilidad y evita dependencia de un único proveedor.</p>
+                        <div class="force-strategy">
+                            <h4>Ventaja Competitiva:</h4>
+                            <ul>
+                                <li>Multi-proveedor en la nube para reducir riesgos</li>
+                                <li>Arquitectura modular que evita monopolio tecnológico</li>
+                                <li>Capacidad de migración entre plataformas cloud</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fuerza 3 -->
+                <div class="force-card" data-force="3">
+                    <div class="force-header">
+                        <div class="force-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="force-title">
+                            <h3>Poder de Negociación de los Clientes</h3>
+                            <div class="force-level high">
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-label">Alto</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="force-content">
+                        <p>Las PYMES colombianas son altamente sensibles al precio y buscan soluciones que ofrezcan alto valor con bajo costo.</p>
+                        <div class="force-strategy">
+                            <h4>Propuesta de Valor:</h4>
+                            <ul>
+                                <li>Planes escalables según crecimiento del negocio</li>
+                                <li>Soporte local en español con respuesta rápida</li>
+                                <li>Facilidad de uso que reduce costos de capacitación</li>
+                                <li>Implementación rápida y mínima interrupción operativa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fuerza 4 -->
+                <div class="force-card" data-force="4">
+                    <div class="force-header">
+                        <div class="force-icon">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <div class="force-title">
+                            <h3>Amenaza de Productos Sustitutos</h3>
+                            <div class="force-level moderate">
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-label">Moderada</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="force-content">
+                        <p>Existen herramientas aisladas que ofrecen funciones contables o administrativas parciales, pero pocas integran todas las áreas del negocio.</p>
+                        <div class="force-strategy">
+                            <h4>Diferenciación:</h4>
+                            <ul>
+                                <li>Plataforma integral modular vs soluciones parciales</li>
+                                <li>Localización específica para normativa colombiana</li>
+                                <li>Integración completa entre módulos empresariales</li>
+                                <li>Automatización de procesos cross-funcionales</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fuerza 5 -->
+                <div class="force-card" data-force="5">
+                    <div class="force-header">
+                        <div class="force-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="force-title">
+                            <h3>Rivalidad entre Competidores Existentes</h3>
+                            <div class="force-level high">
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-dot"></span>
+                                <span class="level-label">Alta</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="force-content">
+                        <p>El mercado incluye competidores consolidados como SAP Business One, Odoo y Siigo, con presencia establecida en el mercado colombiano.</p>
+                        <div class="force-strategy">
+                            <h4>Posicionamiento Único:</h4>
+                            <ul>
+                                <li>Personalización modular adaptada a PYMES locales</li>
+                                <li>Soporte especializado en normativa DIAN y fiscal colombiana</li>
+                                <li>Implementación ágil con mínima configuración</li>
+                                <li>Enfoque en usabilidad y experiencia del usuario final</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="porter-conclusion">
+                <div class="conclusion-card">
+                    <h3>Conclusión Estratégica</h3>
+                    <p>El análisis de Porter revela que <strong>Intotouch posee ventajas competitivas sostenibles</strong> mediante su enfoque local, arquitectura modular y especialización en normativa colombiana. La estrategia debe centrarse en:</p>
+                    <div class="strategy-points">
+                        <div class="strategy-point">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Diferenciación por localización y soporte</span>
+                        </div>
+                        <div class="strategy-point">
+                            <i class="fas fa-chess-knight"></i>
+                            <span>Enfoque en nicho de PYMES colombianas</span>
+                        </div>
+                        <div class="strategy-point">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span>Flexibilidad modular vs soluciones rígidas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Océano Azul -->
+    <section id="oceano-azul" class="blue-ocean">
+        <div class="container">
+            <h2 class="section-title">Estrategia de Océano Azul</h2>
+            <p class="section-subtitle">Creando Nuevos Espacios de Mercado para PYMES Colombianas</p>
+            
+            <div class="ocean-intro">
+                <div class="ocean-card">
+                    <i class="fas fa-water"></i>
+                    <h3>Navegando en Aguas Inexploradas</h3>
+                    <p>Intotouch busca crear un nuevo espacio de mercado al ofrecer un ERP modular accesible, localizado y adaptable para PYMES, reduciendo la complejidad y costos de implementación característicos de los ERP tradicionales.</p>
+                    <div class="ocean-visual">
+                        <div class="red-ocean">
+                            <h4>Océano Rojo</h4>
+                            <p>Competencia en mercados existentes</p>
+                        </div>
+                        <div class="blue-ocean-arrow">
+                            <i class="fas fa-long-arrow-alt-right"></i>
+                        </div>
+                        <div class="blue-ocean-target">
+                            <h4>Océano Azul</h4>
+                            <p>Creación de nuevos mercados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ocean-framework">
+                <h3>Marco de las 4 Acciones</h3>
+                <p class="framework-subtitle">Reconstrucción de elementos de valor para el mercado de PYMES</p>
+                
+                <div class="framework-grid">
+                    <!-- Eliminar -->
+                    <div class="framework-card eliminate">
+                        <div class="framework-header">
+                            <div class="framework-icon">
+                                <i class="fas fa-times-circle"></i>
+                            </div>
+                            <h4>Eliminar</h4>
+                        </div>
+                        <div class="framework-content">
+                            <p>Elementos que la industria da por sentados pero que ya no tienen valor</p>
+                            <ul>
+                                <li>
+                                    <strong>Dependencia de licencias costosas</strong>
+                                    <span>Modelo de suscripción accesible sin costos iniciales elevados</span>
+                                </li>
+                                <li>
+                                    <strong>Consultorías extensas y costosas</strong>
+                                    <span>Implementación guiada y automatizada</span>
+                                </li>
+                                <li>
+                                    <strong>Contratos de largo plazo</strong>
+                                    <span>Flexibilidad mensual según necesidades</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Reducir -->
+                    <div class="framework-card reduce">
+                        <div class="framework-header">
+                            <div class="framework-icon">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            <h4>Reducir</h4>
+                        </div>
+                        <div class="framework-content">
+                            <p>Elementos que deben reducirse muy por debajo del estándar de la industria</p>
+                            <ul>
+                                <li>
+                                    <strong>Tiempos de implementación</strong>
+                                    <span>De meses a días con configuración inteligente</span>
+                                </li>
+                                <li>
+                                    <strong>Curva de aprendizaje</strong>
+                                    <span>Interfaz intuitiva y capacitación integrada</span>
+                                </li>
+                                <li>
+                                    <strong>Complejidad técnica</strong>
+                                    <span>Automatización de procesos complejos</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Incrementar -->
+                    <div class="framework-card increase">
+                        <div class="framework-header">
+                            <div class="framework-icon">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <h4>Incrementar</h4>
+                        </div>
+                        <div class="framework-content">
+                            <p>Elementos que deben incrementarse muy por encima del estándar de la industria</p>
+                            <ul>
+                                <li>
+                                    <strong>Integración con servicios locales</strong>
+                                    <span>Conexión nativa con DIAN, bancos y nómina electrónica</span>
+                                </li>
+                                <li>
+                                    <strong>Automatización fiscal</strong>
+                                    <span>Cumplimiento normativo automático y actualizado</span>
+                                </li>
+                                <li>
+                                    <strong>Soporte local especializado</strong>
+                                    <span>Asesoría en normativa colombiana en tiempo real</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Crear -->
+                    <div class="framework-card create">
+                        <div class="framework-header">
+                            <div class="framework-icon">
+                                <i class="fas fa-plus-circle"></i>
+                            </div>
+                            <h4>Crear</h4>
+                        </div>
+                        <div class="framework-content">
+                            <p>Elementos que nunca han sido ofrecidos por la industria pero que crean valor</p>
+                            <ul>
+                                <li>
+                                    <strong>Ecosistema digital colaborativo</strong>
+                                    <span>Red de PYMES conectadas y compartiendo mejores prácticas</span>
+                                </li>
+                                <li>
+                                    <strong>Módulos plug-and-play</strong>
+                                    <span>Contabilidad, inventario, CRM y analítica integrados</span>
+                                </li>
+                                <li>
+                                    <strong>Marketplace de extensiones</strong>
+                                    <span>Funcionalidades adicionales según sector específico</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="value-innovation">
+                <div class="innovation-card">
+                    <h3>Propuesta de Valor Innovadora</h3>
+                    <div class="innovation-grid">
+                        <div class="innovation-item">
+                            <div class="innovation-icon">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="innovation-content">
+                                <h4>Modularidad Radical</h4>
+                                <p>Las PYMES pagan solo por lo que necesitan, escalando módulos según crecimiento sin cambios disruptivos.</p>
+                            </div>
+                        </div>
+                        <div class="innovation-item">
+                            <div class="innovation-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="innovation-content">
+                                <h4>Hiper-localización</h4>
+                                <p>Desarrollado específicamente para las necesidades y normativas del mercado colombiano.</p>
+                            </div>
+                        </div>
+                        <div class="innovation-item">
+                            <div class="innovation-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="innovation-content">
+                                <h4>Implementación Express</h4>
+                                <p>Operativo en días, no meses, con migración asistida y configuración inteligente.</p>
+                            </div>
+                        </div>
+                        <div class="innovation-item">
+                            <div class="innovation-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <div class="innovation-content">
+                                <h4>Comunidad Colaborativa</h4>
+                                <p>Ecosistema donde las PYMES comparten experiencias y mejores prácticas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ocean-conclusion">
+                <div class="conclusion-banner">
+                    <h3>🚀 Creando Océanos Azules en el Mercado Colombiano</h3>
+                    <p>Intotouch no compite en el saturado mercado de ERPs empresariales, sino que <strong>crea una nueva categoría</strong> específica para PYMES colombianas, combinando accesibilidad, localización y modularidad de manera única.</p>
+                    <div class="conclusion-stats">
+                        <div class="stat">
+                            <span class="number">70%</span>
+                            <span class="label">Reducción en costos de implementación</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">85%</span>
+                            <span class="label">Menor tiempo de puesta en marcha</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">100%</span>
+                            <span class="label">Cumplimiento normativo automatizado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Estamos aquí para ayudarte</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Oficina Principal</h4>
+                            <p>Av. Principal 123, Ciudad Empresarial</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@intotouch.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>Lun - Vie: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Asunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Tu mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Intotouch</h3>
+                    <p>Líderes en arquitectura empresarial y transformación digital.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#arquitectura">Arquitectura EA</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Arquitectura Empresarial</a></li>
+                        <li><a href="#">Transformación Digital</a></li>
+                        <li><a href="#">Consultoría TI</a></li>
+                        <li><a href="#">Gobernanza</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Suscríbete para recibir actualizaciones.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit">Suscribir</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Intotouch. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
